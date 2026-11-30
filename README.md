@@ -2,8 +2,7 @@
 
 OraCare is a pre-screening prototype for mouth photographs. A person uploads one photo. The system checks that the photo is usable, classifies it, and explains the result in everyday language. It is not a diagnosis and it is not a clinical tool.
 
-**Team:** Yohan Ruchitha (20251194), Novanya Mendis (20240690), Ravindu Dilsara (20241665), Raihan Rizvie (20251286)  
-**Supervisor:** Mr. Sanjula Samarasekara  
+**Team:** Yohan Ruchitha , Novanya Mendis , Ravindu Dilsara , Raihan Rizvie 
 **Institute:** Informatics Institute of Technology, in collaboration with Robert Gordon University
 
 ---

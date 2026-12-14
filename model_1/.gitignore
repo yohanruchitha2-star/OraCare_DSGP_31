@@ -1,0 +1,54 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Medical images and datasets
+suitable/
+Images/
+datasets/
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.dcm
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Trained models and outputs
+trained_models/
+trained_models_*/
+*.keras
+*.h5
+*.tflite
+*.ckpt
+*.onnx
+
+# Local evaluation results
+eda_results/
+model_analysis_results/
+final_evaluation/
+
+# Secrets
+.env
+.env.*
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# V3 local evaluation results
+final_evaluation_v3/
+evaluation_v3/
